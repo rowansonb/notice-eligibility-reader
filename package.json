@@ -1,0 +1,6 @@
+{
+  "name": "공고-자격-판정",
+  "version": "1.0.0",
+  "private": true,
+  "description": "공고 이미지 OCR 후 Solar Pro 4로 참가 자격 판정"
+}

@@ -1,0 +1,323 @@
+/* 기본 스타일 */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif;
+  line-height: 1.8;
+  color: #1a1a1a;
+  background: #f5f5f5;
+  padding: 24px;
+}
+
+.container {
+  max-width: 680px;
+  margin: 0 auto;
+  background: #fff;
+  padding: 32px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+/* 헤더 */
+header {
+  margin-bottom: 28px;
+  border-bottom: 2px solid #1a1a1a;
+  padding-bottom: 16px;
+}
+
+h1 {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.subtitle {
+  font-size: 16px;
+  color: #555;
+}
+
+/* 섹션 */
+.input-section {
+  margin-bottom: 24px;
+}
+
+h2 {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.input-section > p {
+  font-size: 15px;
+  color: #444;
+  margin-bottom: 12px;
+}
+
+.save-note {
+  font-size: 14px;
+  color: #666;
+  background: #f0f0f0;
+  padding: 8px 12px;
+  border-radius: 4px;
+  margin-bottom: 12px;
+}
+
+.required {
+  color: #ef4444;
+  font-weight: 700;
+}
+
+/* 입력 폼 */
+.form-group {
+  margin-bottom: 14px;
+}
+
+label {
+  display: block;
+  font-size: 15px;
+  font-weight: 500;
+  margin-bottom: 6px;
+}
+
+input[type="text"],
+select {
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  background: #fff;
+}
+
+input[type="text"]:focus,
+select:focus {
+  outline: 2px solid #2563eb;
+  border-color: #2563eb;
+}
+
+/* 업로드 영역 */
+.upload-area {
+  border: 2px dashed #aaa;
+  border-radius: 8px;
+  padding: 40px 20px;
+  text-align: center;
+  cursor: pointer;
+  transition: border-color 0.2s;
+}
+
+.upload-area:hover {
+  border-color: #2563eb;
+}
+
+.upload-label {
+  display: inline-block;
+  padding: 12px 24px;
+  background: #2563eb;
+  color: #fff;
+  border-radius: 4px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.upload-area input[type="file"] {
+  display: none;
+}
+
+.image-preview {
+  margin-top: 16px;
+  text-align: center;
+}
+
+.image-preview img {
+  max-width: 100%;
+  max-height: 300px;
+  border-radius: 4px;
+  border: 1px solid #ddd;
+}
+
+.hidden {
+  display: none;
+}
+
+/* OCR textarea */
+.ocr-textarea {
+  width: 100%;
+  min-height: 200px;
+  padding: 14px;
+  font-size: 15px;
+  font-family: 'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  resize: vertical;
+  line-height: 1.7;
+}
+
+.ocr-textarea:focus {
+  outline: 2px solid #2563eb;
+  border-color: #2563eb;
+}
+
+.ocr-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.next-btn,
+.retry-btn,
+.check-btn {
+  padding: 12px 20px;
+  font-size: 16px;
+  font-weight: 600;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.next-btn {
+  background: #2563eb;
+  color: #fff;
+  flex: 1;
+}
+
+.next-btn:hover {
+  background: #1d4ed8;
+}
+
+.retry-btn {
+  background: #f0f0f0;
+  color: #333;
+}
+
+.retry-btn:hover {
+  background: #e0e0e0;
+}
+
+/* 버튼 */
+.check-btn {
+  width: 100%;
+  padding: 16px;
+  font-size: 18px;
+  font-weight: 600;
+  background: #1a1a1a;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 8px;
+}
+
+.check-btn:disabled {
+  background: #aaa;
+  cursor: not-allowed;
+}
+
+.check-btn:not(:disabled):hover {
+  background: #333;
+}
+
+.save-status {
+  margin-top: 8px;
+  font-size: 14px;
+  min-height: 20px;
+}
+
+.save-status.success {
+  color: #22c55e;
+}
+
+.save-status.error {
+  color: #ef4444;
+}
+
+/* 결과 섹션 */
+.result-section {
+  margin-top: 28px;
+  padding-top: 24px;
+  border-top: 2px solid #1a1a1a;
+}
+
+.result-item {
+  margin-bottom: 14px;
+  padding: 12px 16px;
+  background: #f8f8f8;
+  border-left: 4px solid #2563eb;
+  border-radius: 0 4px 4px 0;
+}
+
+.result-item.confirm {
+  border-left-color: #f59e0b;
+}
+
+.result-item.not-possible {
+  border-left-color: #ef4444;
+}
+
+.result-label {
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.result-text {
+  font-size: 15px;
+}
+
+.result-quote {
+  margin-top: 8px;
+  padding: 8px 12px;
+  background: #fff;
+  border: 1px solid #ddd;
+  font-style: italic;
+  color: #555;
+}
+
+.result-quote::before {
+  content: "공고 원문은 다음과 같습니다. ";
+  font-weight: 500;
+  color: #2563eb;
+}
+
+footer {
+  margin-top: 28px;
+  padding-top: 16px;
+  border-top: 1px solid #ddd;
+  font-size: 14px;
+  color: #777;
+}
+
+/* 로딩 */
+.loading {
+  text-align: center;
+  padding: 40px;
+  font-size: 16px;
+  color: #555;
+}
+
+.spinner {
+  display: inline-block;
+  width: 32px;
+  height: 32px;
+  border: 3px solid #ddd;
+  border-top-color: #2563eb;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+  margin-right: 8px;
+  vertical-align: middle;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.error-message {
+  background: #fef2f2;
+  color: #ef4444;
+  padding: 12px 16px;
+  border-radius: 4px;
+  border-left: 4px solid #ef4444;
+  margin-bottom: 16px;
+}

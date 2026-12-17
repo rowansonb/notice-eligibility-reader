@@ -1,5 +1,3 @@
-import { createClient } from '@upstage-ai/upstage-js-sdk';
-
 // Upstage API 클라이언트 (OpenAI 호환)
 const UPSTAGE_BASE_URL = 'https://api.upstage.ai/v1';
 
